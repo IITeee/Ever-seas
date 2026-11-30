@@ -1,6 +1,6 @@
 # Ever Seas
 
-Presentation site for **Ever Seas**, an endless-ocean game coming to PC.
+Presentation site for **Ever Seas**, a game set on an endless ocean.
 
 The site is static HTML, CSS, and JavaScript in [`site/`](site/). GitHub Actions (`.github/workflows/pages.yml`) publishes that folder to GitHub Pages, with the custom domain `everseas.app` (`site/CNAME`).
 
