@@ -314,6 +314,26 @@ h1 {
 
 .panel { background: var(--bg-2); }
 
+
+.trailer-frame {
+  margin-top: 1.6rem;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #04080d;
+  border: 1px solid var(--line);
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.35);
+}
+
+.trailer-frame video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #04080d;
+  vertical-align: middle;
+}
+
+
 h2 {
   font-size: clamp(2.6rem, 5vw, 4.4rem);
 }
