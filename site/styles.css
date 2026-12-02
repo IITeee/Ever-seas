@@ -255,6 +255,12 @@ h1 {
   color: #1c140b;
 }
 
+.btn-primary:hover,
+.btn-primary:focus-visible {
+  background: #f3d7a0;
+  color: #1c140b;
+}
+
 .btn-primary:disabled {
   cursor: not-allowed;
   opacity: 1;
