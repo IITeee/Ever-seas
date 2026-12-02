@@ -13,7 +13,7 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   deploy:
@@ -22,8 +22,12 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Checkout
+      # Always publish the tip of main/site, even if a delayed
+      # workflow run was triggered by an earlier commit on main.
+      - name: Checkout the current main branch
         uses: actions/checkout@v7
+        with:
+          ref: main
 
       - name: Decode screenshot assets
         run: python3 site/decode-assets.py
